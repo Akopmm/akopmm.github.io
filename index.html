@@ -36,7 +36,9 @@ nav .links a{margin-left:22px;color:var(--muted);font-size:15px}
 .short{display:none}
 .hero h1{font-size:clamp(38px,6vw,64px);line-height:1.05;margin:0 0 14px;letter-spacing:-.02em}
 .hero p{font-size:clamp(18px,2.2vw,22px);max-width:560px;margin:0 0 26px;color:#e8eef3}
-.btn{display:inline-block;padding:11px 20px;border-radius:999px;background:#fff;color:var(--ink);font-weight:600;margin-right:10px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btns.center{justify-content:center}
+.btn{display:inline-block;padding:11px 20px;border-radius:999px;background:#fff;color:var(--ink);font-weight:600;}
 .btn:focus-visible,a:focus-visible{outline:3px solid #7fb3d9;outline-offset:2px}
 .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
 section{max-width:1120px;margin:0 auto;padding:88px 28px 24px}
@@ -62,12 +64,12 @@ h2{font-size:32px;letter-spacing:-.01em;margin:0 0 8px}
 .contact a.btn:hover{text-decoration:none;opacity:.85}
 .contact .lead{margin:0 auto 26px}
 footer{text-align:center;color:var(--muted);font-size:14px;padding:30px;border-top:1px solid var(--line)}
-@media(max-width:440px){.full{display:none}.short{display:inline}}
+@media(max-width:440px){.full{display:none}.short{display:inline}.btns.center{flex-direction:column;align-items:center}.btns.center .btn{width:80%;text-align:center}}
 @media(max-width:760px){
  nav .links a{margin-left:12px;font-size:14px}
  nav .links a.hide{display:none}
- .hero::before{background:linear-gradient(0deg,rgba(10,16,24,.75) 0%,rgba(10,16,24,.2) 70%)}
- .hero{align-items:flex-end}
+ .hero::before{background:linear-gradient(180deg,rgba(21,27,34,0) 0%,rgba(21,27,34,0) 38%,rgba(21,27,34,.85) 55%,rgba(21,27,34,1) 64%)}
+ .hero{align-items:flex-end;min-height:min(100svh,860px);background-color:#151b22;background-size:auto 64%;background-position:70% 0}
 }
 </style>
 </head>
@@ -82,7 +84,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:30px;border-t
     <div class="eyebrow">Senior Data Scientist, Treasury AI<span class="full"> · Amsterdam</span></div>
     <h1>Akop<br>Babadzhanyan</h1>
     <p>I build production LLM and probabilistic-forecasting systems for treasury, on SAP finance data.</p>
-    <a class="btn" href="#work">Selected work</a><a class="btn ghost" href="#contact">Get in touch</a>
+    <div class="btns"><a class="btn" href="#work">Selected work</a><a class="btn ghost" href="#contact">Get in touch</a></div>
   </div>
 </header>
 
@@ -137,9 +139,9 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:30px;border-t
 <section id="contact" class="contact">
   <h2>Let's talk</h2>
   <p class="lead">Working on applied AI in finance or forecasting? I'd be glad to hear from you.</p>
-  <a class="btn" href="https://www.linkedin.com/in/akop-babadzhanyan-6957155a/">Connect on LinkedIn</a>
+  <div class="btns center"><a class="btn" href="https://www.linkedin.com/in/akop-babadzhanyan-6957155a/">Connect on LinkedIn</a>
   <a class="btn out" href="cv.pdf">CV (PDF)</a>
-  <a class="btn out" href="https://github.com/Akopmm">GitHub</a>
+  <a class="btn out" href="https://github.com/Akopmm">GitHub</a></div>
 </section>
 
 </main>
