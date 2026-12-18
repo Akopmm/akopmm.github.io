@@ -52,7 +52,10 @@ h2{font-size:32px;letter-spacing:-.01em;margin:0 0 8px}
 .photos .t{grid-column:span 2;grid-row:span 2}
 .photos .s{grid-column:span 2;grid-row:span 1}
 .contact{text-align:center;padding-bottom:80px}
-.contact a.btn{background:var(--ink);color:#fff}
+.contact a.btn{background:var(--ink);color:#fff;border:1px solid var(--ink)}
+.contact a.btn.out{background:transparent;color:var(--ink);border:1px solid #c9ced6}
+.contact a.btn:hover{text-decoration:none;opacity:.85}
+.contact .lead{margin:0 auto 26px}
 footer{text-align:center;color:var(--muted);font-size:14px;padding:30px;border-top:1px solid var(--line)}
 @media(max-width:760px){
  nav .links a{margin-left:12px;font-size:14px}
@@ -135,9 +138,9 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:30px;border-t
 
 <section id="contact" class="contact">
   <h2>Let's talk</h2>
-  <p class="lead" style="margin:0 auto 26px">Interested in applied AI for finance, forecasting, or just photography? Write to me.</p>
+  <p class="lead">Working on applied AI in finance or forecasting? I'd be glad to hear from you.</p>
   <a class="btn" href="mailto:akop.babadzhanyan@gmail.com">Email</a>
-  <a class="btn ghost" style="color:var(--ink);border-color:var(--line)" href="https://github.com/Akopmm">GitHub</a>
+  <a class="btn out" href="https://github.com/Akopmm">GitHub</a>
 </section>
 
 <footer>© 2026 Akop Babadzhanyan · Amsterdam</footer>
