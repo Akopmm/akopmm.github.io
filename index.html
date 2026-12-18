@@ -46,7 +46,8 @@ h2{font-size:32px;letter-spacing:-.01em;margin:0 0 8px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
 .card.wide{grid-column:span 2}
-@media(max-width:1000px){.card.wide{grid-column:auto}}
+.card.wide ul{columns:2;column-gap:28px}
+@media(max-width:1000px){.card.wide{grid-column:auto}.card.wide ul{columns:1}}
 .card .tag{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);font-weight:700}
 .card h3{margin:8px 0 8px;font-size:20px}
 .card p{margin:0;color:var(--muted);font-size:15.5px}
@@ -90,21 +91,20 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:30px;border-t
   <div class="about">
     <div>
       <h2>About</h2>
-      <p>At Booking.com I first managed and grew the data-science team; in 2026 I chose to step out of people management to focus fully on building, as Senior Data Scientist, Treasury AI. I've built cash-flow forecasting, model-driven prefunding buffers, an FX-trigger forecast-error model and an LLM transaction-categorisation platform. It all runs on SAP and Snowflake data, in production under SOX, and the forecasting platform has been reused by Agoda and Rentalcars.</p>
-      <p>Before that I was Head of Data Products at Leroy Merlin, a data science consultant at BCG and McKinsey, and a risk management consultant at EY. I hold a six-year specialist degree in Mathematics (Probability Theory, MSc equivalent) from Lomonosov Moscow State University.</p>
-      <p>The hard part is rarely the model. It's making the maths survive messy ERP data and audit controls.</p>
+      <p>At Booking.com I first managed and grew the data-science team; in 2026 I chose to step out of people management to focus fully on building, as Senior Data Scientist, Treasury AI. As a manager I hired and coached data scientists to independent model ownership and designed the team's analytics career line. I've built cash-flow forecasting, model-driven prefunding buffers, an FX-trigger forecast-error model and an LLM transaction-categorisation platform. It all runs on SAP and Snowflake data, in production under SOX, and the forecasting platform has been reused by Agoda and Rentalcars.</p>
+      <p>Before that I was Head of Data Products at Leroy Merlin, a data-science consultant at BCG and McKinsey, and a risk management consultant at EY. I hold a six-year specialist degree in Mathematics (Probability Theory, MSc equivalent) from Lomonosov Moscow State University.</p>
     </div>
   </div>
 </section>
 
 <section id="work">
   <h2>Selected work</h2>
-  <p class="lead">Production systems, not prototypes. Built end to end and owned after launch.</p>
+  <p class="lead">The hard part is rarely the model. It's making the maths survive messy ERP data and audit controls. Everything below is built end to end and owned after launch.</p>
   <div class="grid">
     <div class="card">
       <div class="tag">LLM · SAP S/4HANA finance data</div>
       <h3>Transaction categorisation with LLMs</h3>
-      <p>An LLM platform that reasons over SAP S/4HANA finance data (universal journal, bank statements, SLT-replicated schemas in HANA) and Snowflake to categorise transactions across the company's bank accounts, replacing manual spreadsheet work and third-party software.</p>
+      <p>A solo-built LLM platform that reasons over SAP S/4HANA finance data (universal journal, bank statements, SLT-replicated schemas in HANA) and Snowflake to categorise bank transactions across the group, replacing manual spreadsheet work and third-party software.</p>
     </div>
     <div class="card">
       <div class="tag">Probabilistic forecasting</div>
